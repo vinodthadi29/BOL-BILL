@@ -78,3 +78,19 @@ No environment variables are required. `.env.example` is included to make that e
 ## License
 
 Prototype source code for the India Runs on Voice hackathon submission.
+
+## Version 2 — Midnight Mint
+
+New counter workflow: batch previews, ambiguous customer selection, session context, spoken confirmation, pending amount correction, duplicate and overpayment warnings, append-only reversals, spoken daily briefing and copyable reminder drafts. Use the daylight toggle in the header. Example commands:
+
+- Ramesh Kumar 240 credit
+- No, 240 kaadhu 340 (while preview is pending)
+- Confirm
+- He paid 200
+- Ramesh 150 credit (choose the intended customer)
+- Ramesh Kumar 200 credit, Sita 150 credit
+- Aaj ka hisaab batao
+- Ramesh Kumar reminder
+- Undo last entry
+
+This is a local-device prototype, not a production financial system. Recognition uses the browser's speech service and may require internet. Tap the microphone again for each spoken turn; typed commands are always available. Language parsing is rule-based, not unrestricted natural language. Reminder drafts are not sent. No cloud sync or authentication is implemented. Demo customer details are fictional; do not use real financial data. Version 2 uses a separate local storage key from version 1.
