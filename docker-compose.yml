@@ -1,0 +1,7 @@
+services:
+  bol-bill:
+    build: .
+    container_name: bol-bill
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
